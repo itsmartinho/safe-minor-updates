@@ -1,0 +1,12 @@
+{
+  "projects": [
+    {
+      "name": "my-web-app",
+      "path": "~/workspace/my-web-app",
+      "pm": "pnpm",
+      "branch": "main",
+      "min_age_days": 3,
+      "checks": ["lint", "test", "build"]
+    }
+  ]
+}
